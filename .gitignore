@@ -1,0 +1,7 @@
+# Ignore dataset folders
+Task 3/training_set/
+Task 3/training_set/benign/
+Task 3/training_set/malignant/
+
+# Ignore Jupyter checkpoints
+.ipynb_checkpoints/
